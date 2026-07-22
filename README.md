@@ -23,12 +23,12 @@ They are not tutorials-followed. Most start from a blank file: backpropagation i
 
 ```mermaid
 flowchart LR
-    A["Foundations<br/><small>build the primitives</small>"] --> B["Classical ML<br/><small>real data, honest metrics</small>"]
-    B --> C["Deep Learning<br/><small>CNNs & transformers from scratch</small>"]
-    C --> D["LLM Engineering<br/><small>extraction · eval · cost</small>"]
-    D --> E["RAG Systems<br/><small>grounded, measurable retrieval</small>"]
-    E --> F["Agents<br/><small>tool use & failure recovery</small>"]
-    F --> G["Serving & MLOps<br/><small>ship it, then watch it</small>"]
+    A["<b>Foundations</b><br/>build the primitives"] --> B["<b>Classical ML</b><br/>real data, honest metrics"]
+    B --> C["<b>Deep Learning</b><br/>CNNs & transformers<br/>from scratch"]
+    C --> D["<b>LLM Engineering</b><br/>extraction · eval · cost"]
+    D --> E["<b>RAG Systems</b><br/>grounded, measurable<br/>retrieval"]
+    E --> F["<b>Agents</b><br/>tool use &<br/>failure recovery"]
+    F --> G["<b>Serving & MLOps</b><br/>ship it, then watch it"]
 ```
 
 ## Start here (5-minute tour)
